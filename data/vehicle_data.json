@@ -1,0 +1,202 @@
+[
+    {
+        "v_num": "V001",
+        "v_image": "images_to_test/ambulance1.png",
+        "v_plate_image": "data/extracted_plates/V001_plate.jpg",
+        "v_type": "ambulance",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "BJR911",
+        "v_plate_segment": "BJR 911",
+        "v_plate_state": "Selangor"
+    },
+    {
+        "v_num": "V002",
+        "v_image": "images_to_test/ambulance2.png",
+        "v_plate_image": "data/extracted_plates/V002_plate.jpg",
+        "v_type": "ambulance",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "BQL3037",
+        "v_plate_segment": "BQL 3037",
+        "v_plate_state": "Selangor"
+    },
+    {
+        "v_num": "V003",
+        "v_image": "images_to_test/bus1.jpg",
+        "v_plate_image": "data/extracted_plates/V003_plate.jpg",
+        "v_type": "bus",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "WVJ8156",
+        "v_plate_segment": "WVJ 8156",
+        "v_plate_state": "Kuala Lumpur"
+    },
+    {
+        "v_num": "V004",
+        "v_image": "images_to_test/bus2.png",
+        "v_plate_image": "data/extracted_plates/V004_plate.jpg",
+        "v_type": "bus",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "WVL713",
+        "v_plate_segment": "WVL 713",
+        "v_plate_state": "Kuala Lumpur"
+    },
+    {
+        "v_num": "V005",
+        "v_image": "images_to_test/car1.jpg",
+        "v_plate_image": "data/extracted_plates/V005_plate.jpg",
+        "v_type": "car",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "QAA1989C",
+        "v_plate_segment": "QAA 1989 C",
+        "v_plate_state": "Sarawak"
+    },
+    {
+        "v_num": "V006",
+        "v_image": "images_to_test/car2.jpg",
+        "v_plate_image": "data/extracted_plates/V006_plate.jpg",
+        "v_type": "car",
+        "v_plate_type": "Diplomatic (Red Background)",
+        "v_extracted_char": "48-66-DC",
+        "v_plate_segment": "48-66-DC",
+        "v_plate_state": "Diplomatic / Foreign Mission"
+    },
+    {
+        "v_num": "V007",
+        "v_image": "images_to_test/ladder1.jpg",
+        "v_plate_image": "data/extracted_plates/V007_plate.jpg",
+        "v_type": "ladder truck fire fighter",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "BJU50",
+        "v_plate_segment": "BJU 50",
+        "v_plate_state": "Selangor"
+    },
+    {
+        "v_num": "V008",
+        "v_image": "images_to_test/ladder2.jpg",
+        "v_plate_image": "data/extracted_plates/V008_plate.jpg",
+        "v_type": "ladder truck fire fighter",
+        "v_plate_type": "Standard Black Background (Two-Row)",
+        "v_extracted_char": "BMH1009",
+        "v_plate_segment": "BMH 1009",
+        "v_plate_state": "Selangor"
+    },
+    {
+        "v_num": "V009",
+        "v_image": "images_to_test/military1.jpeg",
+        "v_plate_image": "data/extracted_plates/V009_plate.jpg",
+        "v_type": "military vehicle",
+        "v_plate_type": "Military (Black Background)",
+        "v_extracted_char": "ZC4222",
+        "v_plate_segment": "ZC 4222",
+        "v_plate_state": "Military (Armed Forces)"
+    },
+    {
+        "v_num": "V010",
+        "v_image": "images_to_test/military2.jpeg",
+        "v_plate_image": "data/extracted_plates/V010_plate.jpg",
+        "v_type": "military vehicle",
+        "v_plate_type": "Military (Black Background)",
+        "v_extracted_char": "ZC1708",
+        "v_plate_segment": "ZC 1708",
+        "v_plate_state": "Military (Armed Forces)"
+    },
+    {
+        "v_num": "V011",
+        "v_image": "images_to_test/motor1.jpeg",
+        "v_plate_image": "data/extracted_plates/V011_plate.jpg",
+        "v_type": "motorcycle",
+        "v_plate_type": "Standard Black Background (Two-Row)",
+        "v_extracted_char": "VBY4419",
+        "v_plate_segment": "VBY 4419",
+        "v_plate_state": "Kuala Lumpur"
+    },
+    {
+        "v_num": "V012",
+        "v_image": "images_to_test/motor2.png",
+        "v_plate_image": "data/extracted_plates/V012_plate.jpg",
+        "v_type": "motorcycle",
+        "v_plate_type": "Standard Black Background (Two-Row)",
+        "v_extracted_char": "WNY8762",
+        "v_plate_segment": "WNY 8762",
+        "v_plate_state": "Kuala Lumpur"
+    },
+    {
+        "v_num": "V013",
+        "v_image": "images_to_test/police1.jpg",
+        "v_plate_image": "data/extracted_plates/V013_plate.jpg",
+        "v_type": "police",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "WVB2156",
+        "v_plate_segment": "WVB 2156",
+        "v_plate_state": "Kuala Lumpur"
+    },
+    {
+        "v_num": "V014",
+        "v_image": "images_to_test/police2.png",
+        "v_plate_image": "data/extracted_plates/V014_plate.jpg",
+        "v_type": "police",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "VXX1703",
+        "v_plate_segment": "VXX 1703",
+        "v_plate_state": "Kuala Lumpur"
+    },
+    {
+        "v_num": "V015",
+        "v_image": "images_to_test/taxi1.jpg",
+        "v_plate_image": "data/extracted_plates/V015_plate.jpg",
+        "v_type": "taxi",
+        "v_plate_type": "White Background (Taxi)",
+        "v_extracted_char": "HBA1642",
+        "v_plate_segment": "HBA 1642",
+        "v_plate_state": "Taxi / Hire Car"
+    },
+    {
+        "v_num": "V016",
+        "v_image": "images_to_test/taxi2.jpg",
+        "v_plate_image": "data/extracted_plates/V016_plate.jpg",
+        "v_type": "taxi",
+        "v_plate_type": "White Background (Taxi)",
+        "v_extracted_char": "HWE3071",
+        "v_plate_segment": "HWE 3071",
+        "v_plate_state": "Taxi / Hire Car"
+    },
+    {
+        "v_num": "V017",
+        "v_image": "images_to_test/truck1.jpeg",
+        "v_plate_image": "data/extracted_plates/V017_plate.jpg",
+        "v_type": "truck",
+        "v_plate_type": "Standard Black Background (Two-Row)",
+        "v_extracted_char": "VGL3349",
+        "v_plate_segment": "VGL 3349",
+        "v_plate_state": "Kuala Lumpur"
+    },
+    {
+        "v_num": "V018",
+        "v_image": "images_to_test/truck2.png",
+        "v_plate_image": "data/extracted_plates/V018_plate.jpg",
+        "v_type": "truck",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "PMP2497",
+        "v_plate_segment": "PMP 2497",
+        "v_plate_state": "Penang"
+    },
+    {
+        "v_num": "V019",
+        "v_image": "images_to_test/van1.jpeg",
+        "v_plate_image": "data/extracted_plates/V019_plate.jpg",
+        "v_type": "van",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "JQV9538",
+        "v_plate_segment": "JQV 9538",
+        "v_plate_state": "Johor"
+    },
+    {
+        "v_num": "V020",
+        "v_image": "images_to_test/van2.jpg",
+        "v_plate_image": "data/extracted_plates/V020_plate.jpg",
+        "v_type": "van",
+        "v_plate_type": "Standard Black Background",
+        "v_extracted_char": "WCU8644",
+        "v_plate_segment": "WCU 8644",
+        "v_plate_state": "Kuala Lumpur"
+    }
+]
